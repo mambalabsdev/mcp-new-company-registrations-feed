@@ -207,7 +207,7 @@ server.registerTool(
       "Find companies newly registered in official business registers: UK Companies House (when the server has a COMPANIES_HOUSE_API_KEY), Norway Brreg, Finland PRH, and France BODACC company creation notices. Filter by registered_within_days, industry_codes (NACE based prefixes such as 62 or 70.2, which work across UK SIC 2007, Norway SN2007, and Finland TOL 2008; France has no codes and is skipped when they are set), activity_keywords (register activity text, France and Norway), name_keywords, and locations. Returns one row per company: register, country, company_number, company_name, registration_date, company_type, company_status, industry_codes, industry_description, activity_description, address, postal_code, city, region, website and domain when listed, share_capital, and register_url. Sole traders are never returned. When nothing matches, one free no_results row says why. A run that does not succeed is returned as an error with its run ID. Read-only; requires an APIFY_TOKEN; Apify charges per company row returned plus a run start.",
     annotations: {
       title: "Find newly registered companies",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: false,
       openWorldHint: true,
