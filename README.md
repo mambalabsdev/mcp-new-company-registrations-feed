@@ -21,7 +21,7 @@ An MCP server for the Mamba Labs [Newly Registered Companies, UK, Norway, Finlan
 
 ## What it does
 
-The actor reads UK Companies House (on your own free Companies House key), Norway Brreg, Finland PRH, and France BODACC company creation notices, keeps the companies registered in your window that match your filters, and returns one flat row per company: register number, name, legal form, registration day, industry codes with their description, activity text, registered address, share capital, and the website and domain when the register lists one. Sole traders are never returned, filtered entries are never billed, and when nothing matches one free row says why.
+The actor reads UK Companies House (on your own free Companies House key), Norway Brreg, Finland PRH, and France BODACC company creation notices, keeps the companies registered in your window that match your filters, and returns one flat row per company: register number, name, legal form, registration day, industry codes with their description, activity text, registered address, share capital, and the website and domain when the register lists one, plus `same_address_count`, the other new registrations at the same address in the run, which flags formation agent and virtual office addresses. Sole traders are never returned, filtered entries are never billed, and when nothing matches one free row says why.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
