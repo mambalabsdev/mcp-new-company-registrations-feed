@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs [Newly Registered Companies, UK, Norway, Finland, France](https://apify.com/mambalabs/new-company-registrations-feed) actor on Apify. Give it a registration window, industry codes, activity words, or places. Each run reads four official business registers and returns one row per newly registered company.
 
+![Newly Registered Companies, UK, Norway, Finland, France output sample](docs/screenshots/new-company-registrations-feed.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
